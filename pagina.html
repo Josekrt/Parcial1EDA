@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Encuesta</title>
+</head>
+<body>
+    <h2>¿Cuál es tu lenguaje de programación favorito?&#128512</h2>
+    <form id="formulario">
+        <input type="radio" name="lenguaje" value="JavaScript"> JavaScript<br>
+        <input type="radio" name="lenguaje" value="Python"> Python<br>
+        <input type="radio" name="lenguaje" value="C++"> C++<br>
+        <input type="radio" name="lenguaje" value="Otro"> Otro<br><br>
+        <button type="button" id="botonVotar">Votar</button>
+    </form>
+
+    <h3>Resultados&#127819</h3>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Lenguaje</th>
+                <th>Votos</th>
+                <th>Porcentaje</th>
+            </tr>
+        </thead>
+        <tbody id="resultados"></tbody>
+    </table>
+
+    <script src="formulario.js"></script>
+</body>
+</html>
